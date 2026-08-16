@@ -6,7 +6,7 @@ func ROT47(s string) string {
 	out := []rune(s)
 	for i, r := range out {
 		if r >= 33 && r <= 126 {
-			out[i] = rune(33 + ((int(r)-33+47)%94))
+			out[i] = rune(33 + ((int(r) - 33 + 47) % 94))
 		}
 	}
 	return string(out)
